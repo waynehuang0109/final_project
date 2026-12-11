@@ -1,0 +1,14 @@
+test labels sha1 5fff1e67ac13
+test features (500000, 14) finite
+chance                           val acc 0.10000 (recorded 0.10000)  auc 0.5000 (recorded 0.5000)
+jet mass only (trees)            val acc 0.33398 (recorded 0.33398)  auc 0.7754 (recorded 0.7754)
+logistic regression (IRC-safe)   val acc 0.41151 (recorded 0.41151)  auc 0.8153 (recorded 0.8153)
+boosted trees (IRC-safe)         val acc 0.47499 (recorded 0.47499)  auc 0.8714 (recorded 0.8714)
+boosted trees + particle count   val acc 0.54349 (recorded 0.54349)  auc 0.9008 (recorded 0.9008)
+all saved models reproduce their validation scores; depth 6 -> opening the test set
+chance                           test acc 0.1000  auc 0.5000  (8 s) saved
+jet mass only (trees)            test acc 0.3315  auc 0.7746  (36 s) saved
+logistic regression (IRC-safe)   test acc 0.4117  auc 0.8146  (10 s) saved
+boosted trees (IRC-safe)         test acc 0.4761  auc 0.8717  (40 s) saved
+boosted trees + particle count   test acc 0.5450  auc 0.9010  (39 s) saved
+ALL BASELINE TEST RESULTS SAVED /sessions/rcw-01xhyqnaq456lbs2nccmql2x/mnt/scratch/jetclass_irc_local/results/baseline/test_results.json
