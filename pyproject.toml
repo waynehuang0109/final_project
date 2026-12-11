@@ -1,0 +1,23 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ircpart"
+version = "1.0.0"
+description = "IRC-safe Particle Transformer (IRC-ParT) vs ParT, PFN and boosted trees on JetClass: AI for Physical Sciences final project, NTHU, Fall 2026"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = ["torch", "numpy", "scipy", "scikit-learn", "joblib", "pandas", "matplotlib", "uproot", "awkward", "requests"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ircpart"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["tests"]
+addopts = "-ra"

@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+.venv/
+.venv*/
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+.DS_Store
+
+# Regenerated, never committed (see README):
+#   data/      the JetClass arrays, about 3.3 GB (scripts/build_dataset.py)
+#   outputs/   checkpoints, logs and results of new runs (scripts/run_local.py, scripts/baseline_*.py)
+#   external/  the official ParT and PFN code, cloned at pinned commits
+data/
+outputs/
+external/
+
+# Deliberately committed: results/ (the recorded results of the reported runs), figures/, docs/final_slides.pdf

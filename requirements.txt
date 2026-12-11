@@ -1,0 +1,14 @@
+# Pinned versions with which the test suite was checked from a clean clone (Python 3.13, CPU, 2026-12-11).
+# The original runs used other versions (see README, "Software"). Installs this package too (-e .).
+torch==2.14.1
+numpy==2.4.6
+scipy==1.17.1
+scikit-learn==1.9.1
+joblib==1.6.0
+pandas==3.1.2
+matplotlib==3.11.2
+uproot==5.7.8
+awkward==2.15.1
+requests==2.34.2
+pytest==9.1.1
+-e .
