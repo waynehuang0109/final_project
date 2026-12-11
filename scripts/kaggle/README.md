@@ -17,7 +17,7 @@ from its own cells, so it runs stand-alone; the modules in `src/ircpart/` are th
 `kaggle_final_eval_launcher.py` is the single cell of the final evaluation notebook. It
 
 The launcher refers to our own Kaggle outputs by name, so it is a record of what ran rather than a script to
-rerun; `docs/reproduce.md` describes how to run the same steps.
+rerun; `HOW_TO_RUN.md` at the repository root describes how to run the same steps.
 
 1. copies `jetclass-irc-train.ipynb` and applies three asserted string replacements (each must match exactly once):
    the FFN order of the final IRC-ParT (v2: LayerNorm before Dropout; already applied in `src/ircpart/irc_part.py` and in

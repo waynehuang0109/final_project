@@ -8,7 +8,7 @@ against the original Particle Transformer (ParT), a Particle Flow Network (PFN) 
 IRC-safe jet observables. All models are trained on the same jets with the same budget.
 The slides are [`docs/final_slides.pdf`](docs/final_slides.pdf).
 
-- [`docs/reproduce.md`](docs/reproduce.md): every step, command, run time and pitfall in detail.
+- [`HOW_TO_RUN.md`](HOW_TO_RUN.md): how to run the code: every step, command, run time and pitfall in detail.
 - [`AI_LOG.md`](AI_LOG.md): how AI tools were used, and the cases where they were wrong.
 - [`scripts/kaggle/README.md`](scripts/kaggle/README.md): which notebook versions produced which results.
 
@@ -41,7 +41,8 @@ rejections and robustness tests: [`results/final/final_test_results.md`](results
 | `notebooks/` | the notebooks that produced the reported runs: data preparation, training and evaluation (Kaggle), baseline |
 | `results/` | recorded results of the reported runs: `final/` (networks), `baseline/`, `diagnosis/` |
 | `figures/` | the two figures of the report and slides, rebuilt by `scripts/make_figures.py` |
-| `docs/` | slides; detailed reproduction guide |
+| `HOW_TO_RUN.md` | how to run the code, step by step |
+| `docs/` | the slides |
 | `data/`, `outputs/`, `external/` | not committed: the data arrays, new runs' outputs, the official ParT/PFN code (see Setup) |
 
 ## The data and how it is partitioned
@@ -91,7 +92,7 @@ Expected result: `19 passed` (about 10 s on a CPU). Without `external/`, the Par
 ## Reproducing the results
 
 Commands run from the repository root; times are for an NVIDIA T4 (networks) or a laptop CPU (the rest).
-New runs write to `outputs/`, never to `results/`. Details and the Kaggle route we used: `docs/reproduce.md`.
+New runs write to `outputs/`, never to `results/`. Details and the Kaggle route we used: [`HOW_TO_RUN.md`](HOW_TO_RUN.md).
 
 | Step | Command | Output | Time |
 |---|---|---|---|

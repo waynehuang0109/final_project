@@ -1,4 +1,4 @@
-# Reproducing the results in detail
+# How to run the code
 
 The README gives one command per result. This page adds what each step does, how long it takes, how the
 reported runs were actually made, and what to expect from a rerun. All commands run from the repository root,
